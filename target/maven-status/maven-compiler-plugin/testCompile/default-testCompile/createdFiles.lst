@@ -1,3 +1,4 @@
+testCases\TC006_advSearch.class
 pageObjects\HomePage.class
 pageObjects\MyAccountPage.class
 utilities\ExcelUtility.class
@@ -5,9 +6,11 @@ testBase\BaseClass.class
 pageObjects\AccountRegistrationPage.class
 testCases\TC002_LoginTest.class
 testCases\TC001_AccountRegistrationTest.class
+testCases\selfpractice.class
 pageObjects\LoginPage.class
 pageObjects\BasePage.class
 testCases\TC003_LoginDDT.class
+testCases\TC005_Search.class
 utilities\ExtentReportManager.class
 utilities\DataProviders.class
 testCases\TC_004_Search.class

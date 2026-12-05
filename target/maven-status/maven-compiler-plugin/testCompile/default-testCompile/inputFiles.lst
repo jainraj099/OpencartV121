@@ -4,9 +4,12 @@ C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\page
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\pageObjects\LoginPage.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\pageObjects\MyAccountPage.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testBase\BaseClass.java
+C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testCases\selfpractice.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testCases\TC001_AccountRegistrationTest.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testCases\TC002_LoginTest.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testCases\TC003_LoginDDT.java
+C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testCases\TC005_Search.java
+C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testCases\TC006_advSearch.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\testCases\TC_004_Search.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\utilities\DataProviders.java
 C:\Users\Hp\Downloads\OpencartV121-master\OpencartV121-master\src\test\java\utilities\ExcelUtility.java
